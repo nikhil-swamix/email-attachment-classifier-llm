@@ -1,0 +1,32 @@
+{
+  "example_num": "00009",
+  "html_body_length": 164223,
+  "attachments": [
+    "example_00009_attachment_01.png",
+    "example_00009_attachment_02.png",
+    "example_00009_attachment_03.png",
+    "example_00009_attachment_04.png"
+  ],
+  "classification": {
+    "relevant": [
+      "example_00009_attachment_04.png"
+    ],
+    "irrelevant": [
+      "example_00009_attachment_01.png",
+      "example_00009_attachment_02.png",
+      "example_00009_attachment_03.png"
+    ],
+    "comments": {
+      "example_00009_attachment_01.png": "Image shows the words \"COMPANY LOGO\" in red text centered on a muted teal/gray gradient background.",
+      "example_00009_attachment_02.png": "Image shows the text \"COMPANY LOGO\" in red, centered on a muted blue-gray background.",
+      "example_00009_attachment_03.png": "Image of a simple banner with the text \"COMPANY LOGO\" in red letters over a muted blue-gray background.",
+      "example_00009_attachment_04.png": "A blue, rippling-water background with the red, centered text reading \"Scanned Document.\""
+    }
+  },
+  "comments": {
+    "example_00009_attachment_01.png": "Image shows the words \"COMPANY LOGO\" in red text centered on a muted teal/gray gradient background.",
+    "example_00009_attachment_02.png": "Image shows the text \"COMPANY LOGO\" in red, centered on a muted blue-gray background.",
+    "example_00009_attachment_03.png": "Image of a simple banner with the text \"COMPANY LOGO\" in red letters over a muted blue-gray background.",
+    "example_00009_attachment_04.png": "A blue, rippling-water background with the red, centered text reading \"Scanned Document.\""
+  }
+}

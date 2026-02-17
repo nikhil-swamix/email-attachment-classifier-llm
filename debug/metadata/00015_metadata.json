@@ -1,0 +1,48 @@
+{
+  "example_num": "00015",
+  "html_body_length": 21134,
+  "attachments": [
+    "example_00015_attachment_01.png",
+    "example_00015_attachment_02.png",
+    "example_00015_attachment_03.png",
+    "example_00015_attachment_04.png",
+    "example_00015_attachment_05.jpg",
+    "example_00015_attachment_06.png",
+    "example_00015_attachment_07.jpg",
+    "example_00015_attachment_08.png"
+  ],
+  "classification": {
+    "relevant": [
+      "example_00015_attachment_06.png"
+    ],
+    "irrelevant": [
+      "example_00015_attachment_01.png",
+      "example_00015_attachment_02.png",
+      "example_00015_attachment_03.png",
+      "example_00015_attachment_04.png",
+      "example_00015_attachment_05.jpg",
+      "example_00015_attachment_07.jpg",
+      "example_00015_attachment_08.png"
+    ],
+    "comments": {
+      "example_00015_attachment_01.png": "I don\u2019t see an attachment \u2014 please upload the file or image you want summarized and I\u2019ll provide a one\u2011line comment.",
+      "example_00015_attachment_02.png": "I don\u2019t see an attachment. Please upload the file (image, PDF, or text) or paste the content here and I\u2019ll provide a one-line summary/OCR. Tip: for images, use a clear, well-lit, upright photo.",
+      "example_00015_attachment_03.png": "I don\u2019t see any attachment \u2014 please reupload the file or paste the text/image so I can summarize it.",
+      "example_00015_attachment_04.png": "Image showing the words \"COMPANY LOGO\" in red, centered on a muted blue-gray background.",
+      "example_00015_attachment_05.jpg": "Image shows the words \"COMPANY LOGO\" in pink-red, centered on a muted teal/blue-green background.",
+      "example_00015_attachment_06.png": "Image of a blue, water-textured background with the red, centered text \"Scanned Document.\"",
+      "example_00015_attachment_07.jpg": "Image shows the words \"COMPANY LOGO\" in pink/red, centered on a muted blue-gray background.",
+      "example_00015_attachment_08.png": "Image shows the words \"COMPANY LOGO\" in red, centered on a muted blue-gray background."
+    }
+  },
+  "comments": {
+    "example_00015_attachment_01.png": "I don\u2019t see an attachment \u2014 please upload the file or image you want summarized and I\u2019ll provide a one\u2011line comment.",
+    "example_00015_attachment_02.png": "I don\u2019t see an attachment. Please upload the file (image, PDF, or text) or paste the content here and I\u2019ll provide a one-line summary/OCR. Tip: for images, use a clear, well-lit, upright photo.",
+    "example_00015_attachment_03.png": "I don\u2019t see any attachment \u2014 please reupload the file or paste the text/image so I can summarize it.",
+    "example_00015_attachment_04.png": "Image showing the words \"COMPANY LOGO\" in red, centered on a muted blue-gray background.",
+    "example_00015_attachment_05.jpg": "Image shows the words \"COMPANY LOGO\" in pink-red, centered on a muted teal/blue-green background.",
+    "example_00015_attachment_06.png": "Image of a blue, water-textured background with the red, centered text \"Scanned Document.\"",
+    "example_00015_attachment_07.jpg": "Image shows the words \"COMPANY LOGO\" in pink/red, centered on a muted blue-gray background.",
+    "example_00015_attachment_08.png": "Image shows the words \"COMPANY LOGO\" in red, centered on a muted blue-gray background."
+  }
+}

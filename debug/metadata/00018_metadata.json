@@ -1,0 +1,56 @@
+{
+  "example_num": "00018",
+  "html_body_length": 80240,
+  "attachments": [
+    "example_00018_attachment_01.png",
+    "example_00018_attachment_02.png",
+    "example_00018_attachment_03.png",
+    "example_00018_attachment_04.png",
+    "example_00018_attachment_05.png",
+    "example_00018_attachment_06.png",
+    "example_00018_attachment_07.png",
+    "example_00018_attachment_08.pdf",
+    "example_00018_attachment_09.png",
+    "example_00018_attachment_10.png"
+  ],
+  "classification": {
+    "relevant": [
+      "example_00018_attachment_08.pdf",
+      "example_00018_attachment_09.png",
+      "example_00018_attachment_10.png"
+    ],
+    "irrelevant": [
+      "example_00018_attachment_01.png",
+      "example_00018_attachment_02.png",
+      "example_00018_attachment_03.png",
+      "example_00018_attachment_04.png",
+      "example_00018_attachment_05.png",
+      "example_00018_attachment_06.png",
+      "example_00018_attachment_07.png"
+    ],
+    "comments": {
+      "example_00018_attachment_01.png": "Image of the LinkedIn logo: a white lowercase \"in\" centered in a blue rounded square.",
+      "example_00018_attachment_02.png": "I can\u2019t access the attachment \u2014 please upload the image (or paste the text) and I\u2019ll OCR/describe it and give a one\u2011line summary.",
+      "example_00018_attachment_03.png": "Image of the Facebook logo: a white lowercase \"f\" on a blue square.",
+      "example_00018_attachment_04.png": "I can\u2019t access the attachment here \u2014 please upload the image or paste the text (or attach the file) and I\u2019ll OCR or summarize it in one short comment.",
+      "example_00018_attachment_05.png": "A simple banner image with the centered red text \"COMPANY LOGO\" on a muted blue-green background.",
+      "example_00018_attachment_06.png": "Centered red text that reads \"COMPANY LOGO\" on a muted blue-gray background.",
+      "example_00018_attachment_07.png": "Image showing the words \"COMPANY LOGO\" in red, centered on a muted blue-gray background.",
+      "example_00018_attachment_08.pdf": "\u041a\u0432\u0438\u0442\u0430\u043d\u0446\u0438\u044f 03/01/2026 \u21162000000002 \u0437\u0430 \u041a\u043b\u0438\u0435\u043d\u0442 1 (\u0415\u0413\u041d -999999999), \u0421\u0433\u0440\u0430\u0434\u0430 Test Building, \u0430\u043f.1, \u0430\u0431\u043e\u043d\u0430\u0442\u0435\u043d \u043d\u043e\u043c\u0435\u0440 177167 \u2014 \u041c\u0435\u0441\u0435\u0447\u043d\u0430 \u0442\u0430\u043a\u0441\u0430 12/25: 1 x \u20ac3.58 = \u20ac3.58 (\u041e\u0431\u0449\u043e 7.00 \u043b\u0432). \u0412\u043a\u043b\u044e\u0447\u0435\u043d \u043b\u0438\u043d\u043a \u043a\u044a\u043c \u043f\u0440\u0438\u043b\u043e\u0436\u0435\u043d\u0438\u0435\u0442\u043e LIVO.",
+      "example_00018_attachment_09.png": "Image of a blue, rippling water background with the red, centered text \"Scanned Document.\"",
+      "example_00018_attachment_10.png": "Photo of calm water with the red overlaid text \"Scanned Document.\""
+    }
+  },
+  "comments": {
+    "example_00018_attachment_01.png": "Image of the LinkedIn logo: a white lowercase \"in\" centered in a blue rounded square.",
+    "example_00018_attachment_02.png": "I can\u2019t access the attachment \u2014 please upload the image (or paste the text) and I\u2019ll OCR/describe it and give a one\u2011line summary.",
+    "example_00018_attachment_03.png": "Image of the Facebook logo: a white lowercase \"f\" on a blue square.",
+    "example_00018_attachment_04.png": "I can\u2019t access the attachment here \u2014 please upload the image or paste the text (or attach the file) and I\u2019ll OCR or summarize it in one short comment.",
+    "example_00018_attachment_05.png": "A simple banner image with the centered red text \"COMPANY LOGO\" on a muted blue-green background.",
+    "example_00018_attachment_06.png": "Centered red text that reads \"COMPANY LOGO\" on a muted blue-gray background.",
+    "example_00018_attachment_07.png": "Image showing the words \"COMPANY LOGO\" in red, centered on a muted blue-gray background.",
+    "example_00018_attachment_08.pdf": "\u041a\u0432\u0438\u0442\u0430\u043d\u0446\u0438\u044f 03/01/2026 \u21162000000002 \u0437\u0430 \u041a\u043b\u0438\u0435\u043d\u0442 1 (\u0415\u0413\u041d -999999999), \u0421\u0433\u0440\u0430\u0434\u0430 Test Building, \u0430\u043f.1, \u0430\u0431\u043e\u043d\u0430\u0442\u0435\u043d \u043d\u043e\u043c\u0435\u0440 177167 \u2014 \u041c\u0435\u0441\u0435\u0447\u043d\u0430 \u0442\u0430\u043a\u0441\u0430 12/25: 1 x \u20ac3.58 = \u20ac3.58 (\u041e\u0431\u0449\u043e 7.00 \u043b\u0432). \u0412\u043a\u043b\u044e\u0447\u0435\u043d \u043b\u0438\u043d\u043a \u043a\u044a\u043c \u043f\u0440\u0438\u043b\u043e\u0436\u0435\u043d\u0438\u0435\u0442\u043e LIVO.",
+    "example_00018_attachment_09.png": "Image of a blue, rippling water background with the red, centered text \"Scanned Document.\"",
+    "example_00018_attachment_10.png": "Photo of calm water with the red overlaid text \"Scanned Document.\""
+  }
+}

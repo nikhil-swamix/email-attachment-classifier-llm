@@ -1,0 +1,19 @@
+{
+  "relevant": [],
+  "irrelevant": [
+    "example_00006_attachment_01.png",
+    "example_00006_attachment_02.png",
+    "example_00006_attachment_03.png",
+    "example_00006_attachment_04.png",
+    "example_00006_attachment_05.png",
+    "example_00006_attachment_06.png"
+  ],
+  "comments": {
+    "example_00006_attachment_01.png": "Image showing the words \"COMPANY LOGO\" in red text centered on a blue-gray background.",
+    "example_00006_attachment_02.png": "Blue square LinkedIn logo with a white lowercase \"in\" centered.",
+    "example_00006_attachment_03.png": "I can\u2019t access the attachment \u2014 please upload the image or paste the text and I\u2019ll summarize it in one short comment.",
+    "example_00006_attachment_04.png": "Facebook logo \u2014 a white lowercase \"f\" on a blue circular background.",
+    "example_00006_attachment_05.png": "A purple video thumbnail showing a centered white play button (no readable text).",
+    "example_00006_attachment_06.png": "Image of a dark bluish-gray background with the red text \"COMPANY LOGO\" centered."
+  }
+}

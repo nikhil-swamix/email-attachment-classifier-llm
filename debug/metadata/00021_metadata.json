@@ -1,0 +1,52 @@
+{
+  "example_num": "00021",
+  "html_body_length": 61090,
+  "attachments": [
+    "example_00021_attachment_01.png",
+    "example_00021_attachment_02.png",
+    "example_00021_attachment_03.png",
+    "example_00021_attachment_04.png",
+    "example_00021_attachment_05.png",
+    "example_00021_attachment_06.png",
+    "example_00021_attachment_07.png",
+    "example_00021_attachment_08.pdf",
+    "example_00021_attachment_09.pdf"
+  ],
+  "classification": {
+    "relevant": [
+      "example_00021_attachment_08.pdf",
+      "example_00021_attachment_09.pdf"
+    ],
+    "irrelevant": [
+      "example_00021_attachment_01.png",
+      "example_00021_attachment_02.png",
+      "example_00021_attachment_03.png",
+      "example_00021_attachment_04.png",
+      "example_00021_attachment_05.png",
+      "example_00021_attachment_06.png",
+      "example_00021_attachment_07.png"
+    ],
+    "comments": {
+      "example_00021_attachment_01.png": "Blue lowercase \"in\" icon \u2014 the LinkedIn logo.",
+      "example_00021_attachment_02.png": "Thumbnail image: a dark purple/blue rectangle with a centered play (triangle) icon.",
+      "example_00021_attachment_03.png": "Image shows the words \"COMPANY LOGO\" in red with a light blue outline, centered on a muted blue-gray background.",
+      "example_00021_attachment_04.png": "Image shows the words \"COMPANY LOGO\" in red outlined text centered on a muted blue-gray background.",
+      "example_00021_attachment_05.png": "Centered red text reading \"COMPANY LOGO\" on a muted dark blue-gray background.",
+      "example_00021_attachment_06.png": "A simple purple rounded-square graphic with a lighter purple inset and three small dot-like shapes.",
+      "example_00021_attachment_07.png": "A purple circular Facebook icon featuring a white lowercase \"f\" centered.",
+      "example_00021_attachment_08.pdf": "Receipt (\u041a\u0432\u0438\u0442\u0430\u043d\u0446\u0438\u044f) dated 06/01/2026, No. 2000000003 from Test Account to \u041a\u043b\u0438\u0435\u043d\u0442 1 (EG\u041d -999999999), Test Building, apt. ap.1, subscriber 177167 \u2014 items: Test 01/26 (partial) \u20ac14.82 and Deposit \u20ac19,985.18; total \u20ac20,000.00 (39,116.60 BGN). Includes LIVO app download link/QR.",
+      "example_00021_attachment_09.pdf": "\u041a\u0432\u0438\u0442\u0430\u043d\u0446\u0438\u044f \u043e\u0442 06/01/2026 \u21162000000003 \u2013 \u0434\u043e\u0441\u0442\u0430\u0432\u0447\u0438\u043a Test Account, \u043f\u043e\u043b\u0443\u0447\u0430\u0442\u0435\u043b \u041a\u043b\u0438\u0435\u043d\u0442 1 (\u0415\u0413\u041d -999999999), \u0441\u0433\u0440\u0430\u0434\u0430 Test Building, \u0430\u043f.1; \u043f\u043e\u0437\u0438\u0446\u0438\u0438: Test 01/26 (\u0447\u0430\u0441\u0442\u0438\u0447\u043d\u043e) \u20ac14.82 \u0438 \u0414\u0435\u043f\u043e\u0437\u0438\u0442 \u20ac19,985.18 \u2014 \u041e\u0431\u0449\u043e \u20ac20,000.00 (39,116.60 \u043b\u0432). \u041b\u0438\u043d\u043a \u043a\u044a\u043c \u043f\u0440\u0438\u043b\u043e\u0436\u0435\u043d\u0438\u0435\u0442\u043e LIVO."
+    }
+  },
+  "comments": {
+    "example_00021_attachment_01.png": "Blue lowercase \"in\" icon \u2014 the LinkedIn logo.",
+    "example_00021_attachment_02.png": "Thumbnail image: a dark purple/blue rectangle with a centered play (triangle) icon.",
+    "example_00021_attachment_03.png": "Image shows the words \"COMPANY LOGO\" in red with a light blue outline, centered on a muted blue-gray background.",
+    "example_00021_attachment_04.png": "Image shows the words \"COMPANY LOGO\" in red outlined text centered on a muted blue-gray background.",
+    "example_00021_attachment_05.png": "Centered red text reading \"COMPANY LOGO\" on a muted dark blue-gray background.",
+    "example_00021_attachment_06.png": "A simple purple rounded-square graphic with a lighter purple inset and three small dot-like shapes.",
+    "example_00021_attachment_07.png": "A purple circular Facebook icon featuring a white lowercase \"f\" centered.",
+    "example_00021_attachment_08.pdf": "Receipt (\u041a\u0432\u0438\u0442\u0430\u043d\u0446\u0438\u044f) dated 06/01/2026, No. 2000000003 from Test Account to \u041a\u043b\u0438\u0435\u043d\u0442 1 (EG\u041d -999999999), Test Building, apt. ap.1, subscriber 177167 \u2014 items: Test 01/26 (partial) \u20ac14.82 and Deposit \u20ac19,985.18; total \u20ac20,000.00 (39,116.60 BGN). Includes LIVO app download link/QR.",
+    "example_00021_attachment_09.pdf": "\u041a\u0432\u0438\u0442\u0430\u043d\u0446\u0438\u044f \u043e\u0442 06/01/2026 \u21162000000003 \u2013 \u0434\u043e\u0441\u0442\u0430\u0432\u0447\u0438\u043a Test Account, \u043f\u043e\u043b\u0443\u0447\u0430\u0442\u0435\u043b \u041a\u043b\u0438\u0435\u043d\u0442 1 (\u0415\u0413\u041d -999999999), \u0441\u0433\u0440\u0430\u0434\u0430 Test Building, \u0430\u043f.1; \u043f\u043e\u0437\u0438\u0446\u0438\u0438: Test 01/26 (\u0447\u0430\u0441\u0442\u0438\u0447\u043d\u043e) \u20ac14.82 \u0438 \u0414\u0435\u043f\u043e\u0437\u0438\u0442 \u20ac19,985.18 \u2014 \u041e\u0431\u0449\u043e \u20ac20,000.00 (39,116.60 \u043b\u0432). \u041b\u0438\u043d\u043a \u043a\u044a\u043c \u043f\u0440\u0438\u043b\u043e\u0436\u0435\u043d\u0438\u0435\u0442\u043e LIVO."
+  }
+}

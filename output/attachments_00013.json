@@ -1,0 +1,13 @@
+{
+  "relevant": [],
+  "irrelevant": [
+    "example_00013_attachment_01.png",
+    "example_00013_attachment_02.png",
+    "example_00013_attachment_03.png"
+  ],
+  "comments": {
+    "example_00013_attachment_01.png": "I don't see an attachment \u2014 please upload the file or image and I'll OCR/summary it in one short comment.",
+    "example_00013_attachment_02.png": "Image of a dark teal background with the red text \"COMPANY LOGO\" centered.",
+    "example_00013_attachment_03.png": "Minimalist seascape: a silhouetted ship on the horizon with the sun low and a few clouds."
+  }
+}

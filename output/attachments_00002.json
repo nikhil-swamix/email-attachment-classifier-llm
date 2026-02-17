@@ -1,0 +1,12 @@
+{
+  "relevant": [
+    "example_00002_attachment_02.pdf"
+  ],
+  "irrelevant": [
+    "example_00002_attachment_01.png"
+  ],
+  "comments": {
+    "example_00002_attachment_01.png": "Centered red text reading \"COMPANY LOGO\" on a muted teal/blue-gray background.",
+    "example_00002_attachment_02.pdf": "Receipt (05/01/2026, No.2000000001) from Test Account to Client 1 (ap.1, subs. 177167): Test 01/26 \u20ac36.92 + Deposit \u20ac474.38 = \u20ac511.30 (BGN 1,000.02). Includes LIVO app download link."
+  }
+}

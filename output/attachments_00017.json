@@ -1,0 +1,24 @@
+{
+  "relevant": [
+    "example_00017_attachment_06.pdf",
+    "example_00017_attachment_07.pdf"
+  ],
+  "irrelevant": [
+    "example_00017_attachment_01.png",
+    "example_00017_attachment_02.png",
+    "example_00017_attachment_03.png",
+    "example_00017_attachment_04.png",
+    "example_00017_attachment_05.png",
+    "example_00017_attachment_08.png"
+  ],
+  "comments": {
+    "example_00017_attachment_01.png": "A simple blue circular icon featuring a white lowercase \"f\" \u2014 the Facebook logo.",
+    "example_00017_attachment_02.png": "Image of a purple rectangular media thumbnail with a white play (triangle) icon centered on it.",
+    "example_00017_attachment_03.png": "Image showing the text \"COMPANY LOGO\" centered on a muted blue-gray background.",
+    "example_00017_attachment_04.png": "Blue square icon with a white lowercase \"in\" \u2014 the LinkedIn logo.",
+    "example_00017_attachment_05.png": "A small purple rounded-square icon showing four centered black dots arranged in a 2\u00d72 grid (resembles a dice face).",
+    "example_00017_attachment_06.pdf": "\u041a\u0432\u0438\u0442\u0430\u043d\u0446\u0438\u044f \u043e\u0442 05/01/2026 \u21162000000001 \u043e\u0442 \u0434\u043e\u0441\u0442\u0430\u0432\u0447\u0438\u043a Test Account \u0437\u0430 \u041a\u043b\u0438\u0435\u043d\u0442 1 (\u0415\u0413\u041d -999999999), \u0430\u043f.1 (\u0430\u0431\u043e\u043d\u0430\u0442\u0435\u043d \u043d\u043e\u043c\u0435\u0440 177167) \u2014 \u0430\u0440\u0442\u0438\u043a\u0443\u043b\u0438: Test 01/26 36.92\u20ac \u0438 \u0414\u0435\u043f\u043e\u0437\u0438\u0442 474.38\u20ac; \u041e\u0431\u0449\u043e 511.30\u20ac (1 000.02 \u043b\u0432); \u0432\u043a\u043b\u044e\u0447\u0435\u043d \u043b\u0438\u043d\u043a \u043a\u044a\u043c \u043c\u043e\u0431\u0438\u043b\u043d\u043e\u0442\u043e \u043f\u0440\u0438\u043b\u043e\u0436\u0435\u043d\u0438\u0435 LIVO.",
+    "example_00017_attachment_07.pdf": "\u041a\u0432\u0438\u0442\u0430\u043d\u0446\u0438\u044f (03/01/2026, \u21162000000002) \u2014 \u0434\u043e\u0441\u0442\u0430\u0432\u0447\u0438\u043a: Test Account; \u043f\u043e\u043b\u0443\u0447\u0430\u0442\u0435\u043b: \u041a\u043b\u0438\u0435\u043d\u0442 1 (\u0415\u0413\u041d -999999999), \u0441\u0433\u0440\u0430\u0434\u0430 Test Building, \u0430\u043f.1, \u0430\u0431\u043e\u043d\u0430\u0442\u0435\u043d \u043d\u043e\u043c\u0435\u0440 177167; \u041c\u0435\u0441\u0435\u0447\u043d\u0430 \u0442\u0430\u043a\u0441\u0430 12/25: 1 x 3.58 \u20ac = 3.58 \u20ac (\u041e\u0431\u0449\u043e 7.00 \u043b\u0432). \u0412\u043a\u043b\u044e\u0447\u0435\u043d \u043b\u0438\u043d\u043a/QR \u0437\u0430 \u043c\u043e\u0431\u0438\u043b\u043d\u043e\u0442\u043e \u043f\u0440\u0438\u043b\u043e\u0436\u0435\u043d\u0438\u0435 LIVO.",
+    "example_00017_attachment_08.png": "Mostly blank white image with a pale rounded gray rectangle on the left and a faint vertical divider line near the center."
+  }
+}

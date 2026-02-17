@@ -1,0 +1,19 @@
+{
+  "example_num": "00019",
+  "html_body_length": 21030,
+  "attachments": [
+    "example_00019_attachment_01.png"
+  ],
+  "classification": {
+    "relevant": [],
+    "irrelevant": [
+      "example_00019_attachment_01.png"
+    ],
+    "comments": {
+      "example_00019_attachment_01.png": "Image shows the words \"COMPANY LOGO\" in red uppercase letters centered on a muted blue-green background."
+    }
+  },
+  "comments": {
+    "example_00019_attachment_01.png": "Image shows the words \"COMPANY LOGO\" in red uppercase letters centered on a muted blue-green background."
+  }
+}

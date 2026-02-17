@@ -1,0 +1,51 @@
+{
+  "example_num": "00011",
+  "html_body_length": 70784,
+  "attachments": [
+    "example_00011_attachment_01.gif",
+    "example_00011_attachment_02.jpg",
+    "example_00011_attachment_03.png",
+    "example_00011_attachment_04.png",
+    "example_00011_attachment_05.gif",
+    "example_00011_attachment_06.gif",
+    "example_00011_attachment_07.gif",
+    "example_00011_attachment_08.png",
+    "example_00011_attachment_09.jpg"
+  ],
+  "classification": {
+    "relevant": [],
+    "irrelevant": [
+      "example_00011_attachment_01.gif",
+      "example_00011_attachment_02.jpg",
+      "example_00011_attachment_03.png",
+      "example_00011_attachment_04.png",
+      "example_00011_attachment_05.gif",
+      "example_00011_attachment_06.gif",
+      "example_00011_attachment_07.gif",
+      "example_00011_attachment_08.png",
+      "example_00011_attachment_09.jpg"
+    ],
+    "comments": {
+      "example_00011_attachment_01.gif": "A small horizontal black rectangle (a short black bar) centered on a white background.",
+      "example_00011_attachment_02.jpg": "Image with the centered text \"COMPANY LOGO\" in red-pink capital letters on a muted blue-green background.",
+      "example_00011_attachment_03.png": "Image shows the centered text \"COMPANY LOGO\" in red on a blue-gray background.",
+      "example_00011_attachment_04.png": "Image shows centered red text reading \"COMPANY LOGO\" on a muted blue-gray gradient background.",
+      "example_00011_attachment_05.gif": "I can\u2019t see the attachment \u2014 please upload the image or file again and I\u2019ll summarize it in one short comment.",
+      "example_00011_attachment_06.gif": "I don't see an attachment. Please upload the file (image or text) or paste the text here and I\u2019ll provide a one-line summary/OCR right away.",
+      "example_00011_attachment_07.gif": "A tiny white square with a short thin horizontal black line centered in the middle.",
+      "example_00011_attachment_08.png": "Image of a muted blue-gray banner with the centered red text \"COMPANY LOGO.\"",
+      "example_00011_attachment_09.jpg": "Image shows the text \"COMPANY LOGO\" in pink capital letters centered on a muted blue-green background."
+    }
+  },
+  "comments": {
+    "example_00011_attachment_01.gif": "A small horizontal black rectangle (a short black bar) centered on a white background.",
+    "example_00011_attachment_02.jpg": "Image with the centered text \"COMPANY LOGO\" in red-pink capital letters on a muted blue-green background.",
+    "example_00011_attachment_03.png": "Image shows the centered text \"COMPANY LOGO\" in red on a blue-gray background.",
+    "example_00011_attachment_04.png": "Image shows centered red text reading \"COMPANY LOGO\" on a muted blue-gray gradient background.",
+    "example_00011_attachment_05.gif": "I can\u2019t see the attachment \u2014 please upload the image or file again and I\u2019ll summarize it in one short comment.",
+    "example_00011_attachment_06.gif": "I don't see an attachment. Please upload the file (image or text) or paste the text here and I\u2019ll provide a one-line summary/OCR right away.",
+    "example_00011_attachment_07.gif": "A tiny white square with a short thin horizontal black line centered in the middle.",
+    "example_00011_attachment_08.png": "Image of a muted blue-gray banner with the centered red text \"COMPANY LOGO.\"",
+    "example_00011_attachment_09.jpg": "Image shows the text \"COMPANY LOGO\" in pink capital letters centered on a muted blue-green background."
+  }
+}

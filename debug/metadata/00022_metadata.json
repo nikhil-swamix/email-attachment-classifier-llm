@@ -1,0 +1,47 @@
+{
+  "example_num": "00022",
+  "html_body_length": 47129,
+  "attachments": [
+    "example_00022_attachment_01.png",
+    "example_00022_attachment_02.png",
+    "example_00022_attachment_03.png",
+    "example_00022_attachment_04.png",
+    "example_00022_attachment_05.png",
+    "example_00022_attachment_06.png",
+    "example_00022_attachment_07.png",
+    "example_00022_attachment_08.png"
+  ],
+  "classification": {
+    "relevant": [],
+    "irrelevant": [
+      "example_00022_attachment_01.png",
+      "example_00022_attachment_02.png",
+      "example_00022_attachment_03.png",
+      "example_00022_attachment_04.png",
+      "example_00022_attachment_05.png",
+      "example_00022_attachment_06.png",
+      "example_00022_attachment_07.png",
+      "example_00022_attachment_08.png"
+    ],
+    "comments": {
+      "example_00022_attachment_01.png": "Centered text reading \"COMPANY LOGO\" in red with a blue outline on a dark blue-gray background.",
+      "example_00022_attachment_02.png": "A simple logo showing a white lowercase \"f\" centered on a purple circular background (Facebook-style icon).",
+      "example_00022_attachment_03.png": "A purple square thumbnail showing a white right-pointing play triangle \u2014 looks like a video/play button.",
+      "example_00022_attachment_04.png": "Centered red text reading \"COMPANY LOGO\" with a thin cyan outline on a muted blue-gray gradient background.",
+      "example_00022_attachment_05.png": "Minimalist panoramic seascape: a dark ship silhouette on the right against a blue sky with a low sun (or moon), a few birds, and calm dark water.",
+      "example_00022_attachment_06.png": "Small blue rounded-square icon with white lowercase \"in\" \u2014 the LinkedIn logo.",
+      "example_00022_attachment_07.png": "A small purple-blue rounded-square cartoon face with two dark eye-like spots and a jagged mouth, resembling a spooky emoji.",
+      "example_00022_attachment_08.png": "A minimal UI snippet: a light-gray rounded rectangle on the left with a thin vertical divider against a white background."
+    }
+  },
+  "comments": {
+    "example_00022_attachment_01.png": "Centered text reading \"COMPANY LOGO\" in red with a blue outline on a dark blue-gray background.",
+    "example_00022_attachment_02.png": "A simple logo showing a white lowercase \"f\" centered on a purple circular background (Facebook-style icon).",
+    "example_00022_attachment_03.png": "A purple square thumbnail showing a white right-pointing play triangle \u2014 looks like a video/play button.",
+    "example_00022_attachment_04.png": "Centered red text reading \"COMPANY LOGO\" with a thin cyan outline on a muted blue-gray gradient background.",
+    "example_00022_attachment_05.png": "Minimalist panoramic seascape: a dark ship silhouette on the right against a blue sky with a low sun (or moon), a few birds, and calm dark water.",
+    "example_00022_attachment_06.png": "Small blue rounded-square icon with white lowercase \"in\" \u2014 the LinkedIn logo.",
+    "example_00022_attachment_07.png": "A small purple-blue rounded-square cartoon face with two dark eye-like spots and a jagged mouth, resembling a spooky emoji.",
+    "example_00022_attachment_08.png": "A minimal UI snippet: a light-gray rounded rectangle on the left with a thin vertical divider against a white background."
+  }
+}

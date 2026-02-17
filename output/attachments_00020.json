@@ -1,0 +1,12 @@
+{
+  "relevant": [
+    "example_00020_attachment_02.png"
+  ],
+  "irrelevant": [
+    "example_00020_attachment_01.png"
+  ],
+  "comments": {
+    "example_00020_attachment_01.png": "Image shows a simple placeholder graphic: centered red text \"COMPANY LOGO\" with a blue shadow on a muted blue-gray background.",
+    "example_00020_attachment_02.png": "A blue, water-textured image with the red centered text: \"Scanned Document.\""
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "example_num": "00024",
+  "html_body_length": 8449,
+  "attachments": [
+    "example_00024_attachment_01.png",
+    "example_00024_attachment_02.pdf",
+    "example_00024_attachment_03.png",
+    "example_00024_attachment_04.pdf",
+    "example_00024_attachment_05.png"
+  ],
+  "classification": {
+    "relevant": [
+      "example_00024_attachment_02.pdf",
+      "example_00024_attachment_04.pdf"
+    ],
+    "irrelevant": [
+      "example_00024_attachment_01.png",
+      "example_00024_attachment_03.png",
+      "example_00024_attachment_05.png"
+    ],
+    "comments": {
+      "example_00024_attachment_01.png": "Image shows the words \"Scanned Document\" in red centered over a blue, water-textured background.",
+      "example_00024_attachment_02.pdf": "\u041f\u043e\u043a\u0430\u043d\u0430 \u0437\u0430 \u043f\u043b\u0430\u0449\u0430\u043d\u0435 \u043e\u0442 10/12/2025 \u21160000000007 \u0437\u0430 \u0430\u0431\u043e\u043d\u0430\u0442\u0435\u043d \u043d\u043e\u043c\u0435\u0440 268316 (\u0430\u043f.7, Test Building) \u2014 \u043c\u0435\u0441\u0435\u0447\u043d\u0430 \u0442\u0430\u043a\u0441\u0430 12/25: 13.29 \u20ac (\u043e\u0431\u0449\u043e 13.29 \u20ac, \u043e\u0431\u0449\u043e \u0432 \u043b\u0432 25.99 \u043b\u0432); \u0434\u043e\u0441\u0442\u0430\u0432\u0447\u0438\u043a Test Account; \u0415\u0413\u041d -999999999; \u043b\u0438\u043d\u043a \u0437\u0430 \u043c\u043e\u0431\u0438\u043b\u043d\u043e \u043f\u0440\u0438\u043b\u043e\u0436\u0435\u043d\u0438\u0435: https://livo.me/download.",
+      "example_00024_attachment_03.png": "Image showing the words \"COMPANY LOGO\" in red, centered on a blue-gray background.",
+      "example_00024_attachment_04.pdf": "Payment notice (10/12/2025, No.0000000007) from Test Account to \u0430\u043f.7 (\u0430\u0431\u043e\u043d\u0430\u0442 \u2116268316): monthly fee 12/25 \u2014 \u20ac13.29 (25.99 \u043b\u0432), includes recipient consent for personal data use and a QR/link to download the LIVO app.",
+      "example_00024_attachment_05.png": "Image showing the centered red text \"COMPANY LOGO\" on a muted blue-gray background."
+    }
+  },
+  "comments": {
+    "example_00024_attachment_01.png": "Image shows the words \"Scanned Document\" in red centered over a blue, water-textured background.",
+    "example_00024_attachment_02.pdf": "\u041f\u043e\u043a\u0430\u043d\u0430 \u0437\u0430 \u043f\u043b\u0430\u0449\u0430\u043d\u0435 \u043e\u0442 10/12/2025 \u21160000000007 \u0437\u0430 \u0430\u0431\u043e\u043d\u0430\u0442\u0435\u043d \u043d\u043e\u043c\u0435\u0440 268316 (\u0430\u043f.7, Test Building) \u2014 \u043c\u0435\u0441\u0435\u0447\u043d\u0430 \u0442\u0430\u043a\u0441\u0430 12/25: 13.29 \u20ac (\u043e\u0431\u0449\u043e 13.29 \u20ac, \u043e\u0431\u0449\u043e \u0432 \u043b\u0432 25.99 \u043b\u0432); \u0434\u043e\u0441\u0442\u0430\u0432\u0447\u0438\u043a Test Account; \u0415\u0413\u041d -999999999; \u043b\u0438\u043d\u043a \u0437\u0430 \u043c\u043e\u0431\u0438\u043b\u043d\u043e \u043f\u0440\u0438\u043b\u043e\u0436\u0435\u043d\u0438\u0435: https://livo.me/download.",
+    "example_00024_attachment_03.png": "Image showing the words \"COMPANY LOGO\" in red, centered on a blue-gray background.",
+    "example_00024_attachment_04.pdf": "Payment notice (10/12/2025, No.0000000007) from Test Account to \u0430\u043f.7 (\u0430\u0431\u043e\u043d\u0430\u0442 \u2116268316): monthly fee 12/25 \u2014 \u20ac13.29 (25.99 \u043b\u0432), includes recipient consent for personal data use and a QR/link to download the LIVO app.",
+    "example_00024_attachment_05.png": "Image showing the centered red text \"COMPANY LOGO\" on a muted blue-gray background."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "example_num": "00012",
+  "html_body_length": 9021,
+  "attachments": [
+    "example_00012_attachment_01.png",
+    "example_00012_attachment_02.png"
+  ],
+  "classification": {
+    "relevant": [],
+    "irrelevant": [
+      "example_00012_attachment_01.png",
+      "example_00012_attachment_02.png"
+    ],
+    "comments": {
+      "example_00012_attachment_01.png": "Image: centered red text reading \"COMPANY LOGO\" on a muted blue-gray gradient background.",
+      "example_00012_attachment_02.png": "Image shows the words \"Scanned Document\" in red text centered over a blue water background."
+    }
+  },
+  "comments": {
+    "example_00012_attachment_01.png": "Image: centered red text reading \"COMPANY LOGO\" on a muted blue-gray gradient background.",
+    "example_00012_attachment_02.png": "Image shows the words \"Scanned Document\" in red text centered over a blue water background."
+  }
+}

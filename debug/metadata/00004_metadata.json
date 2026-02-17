@@ -1,0 +1,40 @@
+{
+  "example_num": "00004",
+  "html_body_length": 44772,
+  "attachments": [
+    "example_00004_attachment_01.png",
+    "example_00004_attachment_02.png",
+    "example_00004_attachment_03.png",
+    "example_00004_attachment_04.jpg",
+    "example_00004_attachment_05.pdf",
+    "example_00004_attachment_06.png"
+  ],
+  "classification": {
+    "relevant": [
+      "example_00004_attachment_05.pdf",
+      "example_00004_attachment_06.png"
+    ],
+    "irrelevant": [
+      "example_00004_attachment_01.png",
+      "example_00004_attachment_02.png",
+      "example_00004_attachment_03.png",
+      "example_00004_attachment_04.jpg"
+    ],
+    "comments": {
+      "example_00004_attachment_01.png": "Image shows the words \"COMPANY LOGO\" in red, centered on a blue-gray background \u2014 a placeholder for a company logo.",
+      "example_00004_attachment_02.png": "Image of a simple placeholder showing the text \"COMPANY LOGO\" in red on a blue-gray background.",
+      "example_00004_attachment_03.png": "Image showing the words \"COMPANY LOGO\" in red text centered on a muted teal/blue background.",
+      "example_00004_attachment_04.jpg": "Image contains the text \"COMPANY LOGO\" in red/pink centered on a muted blue-green background.",
+      "example_00004_attachment_05.pdf": "Receipt (\u041a\u0432\u0438\u0442\u0430\u043d\u0446\u0438\u044f) dated 06/01/2026, No. 2000000003: payment from Test Account to Client 1 for \u20ac20,000.00 (39,116.60 BGN) \u2014 items: Test 01/26 \u20ac14.82 and Deposit \u20ac19,985.18; building: Test Building, apt. ap.1, subscriber no. 177167.",
+      "example_00004_attachment_06.png": "Image showing the words \"Scanned Document\" in red text over a blurred water background \u2014 OCR result: \"Scanned Document.\""
+    }
+  },
+  "comments": {
+    "example_00004_attachment_01.png": "Image shows the words \"COMPANY LOGO\" in red, centered on a blue-gray background \u2014 a placeholder for a company logo.",
+    "example_00004_attachment_02.png": "Image of a simple placeholder showing the text \"COMPANY LOGO\" in red on a blue-gray background.",
+    "example_00004_attachment_03.png": "Image showing the words \"COMPANY LOGO\" in red text centered on a muted teal/blue background.",
+    "example_00004_attachment_04.jpg": "Image contains the text \"COMPANY LOGO\" in red/pink centered on a muted blue-green background.",
+    "example_00004_attachment_05.pdf": "Receipt (\u041a\u0432\u0438\u0442\u0430\u043d\u0446\u0438\u044f) dated 06/01/2026, No. 2000000003: payment from Test Account to Client 1 for \u20ac20,000.00 (39,116.60 BGN) \u2014 items: Test 01/26 \u20ac14.82 and Deposit \u20ac19,985.18; building: Test Building, apt. ap.1, subscriber no. 177167.",
+    "example_00004_attachment_06.png": "Image showing the words \"Scanned Document\" in red text over a blurred water background \u2014 OCR result: \"Scanned Document.\""
+  }
+}

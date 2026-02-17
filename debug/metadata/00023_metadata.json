@@ -1,0 +1,36 @@
+{
+  "example_num": "00023",
+  "html_body_length": 19616,
+  "attachments": [
+    "example_00023_attachment_01.png",
+    "example_00023_attachment_02.gif",
+    "example_00023_attachment_03.pdf",
+    "example_00023_attachment_04.pdf",
+    "example_00023_attachment_05.png"
+  ],
+  "classification": {
+    "relevant": [
+      "example_00023_attachment_03.pdf",
+      "example_00023_attachment_04.pdf"
+    ],
+    "irrelevant": [
+      "example_00023_attachment_01.png",
+      "example_00023_attachment_02.gif",
+      "example_00023_attachment_05.png"
+    ],
+    "comments": {
+      "example_00023_attachment_01.png": "Centered red text reading \"COMPANY LOGO\" with a thin blue outline on a dark teal gradient background.",
+      "example_00023_attachment_02.gif": "The attachment appears to be a very small/blank image with no readable text or discernible content.",
+      "example_00023_attachment_03.pdf": "\u041a\u0432\u0438\u0442\u0430\u043d\u0446\u0438\u044f 03/01/2026 \u21162000000002 \u0437\u0430 \u041a\u043b\u0438\u0435\u043d\u0442 1 (\u0430\u043f.1, Test Building, \u0430\u0431\u043e\u043d\u0430\u0442\u0435\u043d \u2116177167) \u2014 \u041c\u0435\u0441\u0435\u0447\u043d\u0430 \u0442\u0430\u043a\u0441\u0430 12/25: 1 x 3.58 \u20ac = 3.58 \u20ac (\u041e\u0431\u0449\u043e 7.00 \u043b\u0432). \u041b\u0438\u043d\u043a \u043a\u044a\u043c \u043f\u0440\u0438\u043b\u043e\u0436\u0435\u043d\u0438\u0435\u0442\u043e LIVO: https://livo.me/download.",
+      "example_00023_attachment_04.pdf": "Receipt (06/01/2026, No.2000000003) from Test Account to Client 1 for a total of \u20ac20,000 (BGN 39,116.60): items \u2014 Test 01/26 \u20ac14.82 and Deposit \u20ac19,985.18; property Test Building, apt ap.1, subscriber no. 177167.",
+      "example_00023_attachment_05.png": "Small, mostly blank image showing a light-gray rounded rectangle on the left and a thin vertical gray divider on a white background."
+    }
+  },
+  "comments": {
+    "example_00023_attachment_01.png": "Centered red text reading \"COMPANY LOGO\" with a thin blue outline on a dark teal gradient background.",
+    "example_00023_attachment_02.gif": "The attachment appears to be a very small/blank image with no readable text or discernible content.",
+    "example_00023_attachment_03.pdf": "\u041a\u0432\u0438\u0442\u0430\u043d\u0446\u0438\u044f 03/01/2026 \u21162000000002 \u0437\u0430 \u041a\u043b\u0438\u0435\u043d\u0442 1 (\u0430\u043f.1, Test Building, \u0430\u0431\u043e\u043d\u0430\u0442\u0435\u043d \u2116177167) \u2014 \u041c\u0435\u0441\u0435\u0447\u043d\u0430 \u0442\u0430\u043a\u0441\u0430 12/25: 1 x 3.58 \u20ac = 3.58 \u20ac (\u041e\u0431\u0449\u043e 7.00 \u043b\u0432). \u041b\u0438\u043d\u043a \u043a\u044a\u043c \u043f\u0440\u0438\u043b\u043e\u0436\u0435\u043d\u0438\u0435\u0442\u043e LIVO: https://livo.me/download.",
+    "example_00023_attachment_04.pdf": "Receipt (06/01/2026, No.2000000003) from Test Account to Client 1 for a total of \u20ac20,000 (BGN 39,116.60): items \u2014 Test 01/26 \u20ac14.82 and Deposit \u20ac19,985.18; property Test Building, apt ap.1, subscriber no. 177167.",
+    "example_00023_attachment_05.png": "Small, mostly blank image showing a light-gray rounded rectangle on the left and a thin vertical gray divider on a white background."
+  }
+}
