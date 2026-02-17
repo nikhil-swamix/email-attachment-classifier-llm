@@ -13,12 +13,12 @@
       "example_00020_attachment_01.png"
     ],
     "comments": {
-      "example_00020_attachment_01.png": "Image shows a simple placeholder graphic: centered red text \"COMPANY LOGO\" with a blue shadow on a muted blue-gray background.",
-      "example_00020_attachment_02.png": "A blue, water-textured image with the red centered text: \"Scanned Document.\""
+      "example_00020_attachment_01.png": "Image showing 'COMPANY LOGO' text in red color on a dark teal/gray background",
+      "example_00020_attachment_02.png": "This is a scanned document image with blue-toned background and red text reading 'Scanned Document' in the center. No additional readable content, transaction data, or receipt information is visible in this image."
     }
   },
   "comments": {
-    "example_00020_attachment_01.png": "Image shows a simple placeholder graphic: centered red text \"COMPANY LOGO\" with a blue shadow on a muted blue-gray background.",
-    "example_00020_attachment_02.png": "A blue, water-textured image with the red centered text: \"Scanned Document.\""
+    "example_00020_attachment_01.png": "Image showing 'COMPANY LOGO' text in red color on a dark teal/gray background",
+    "example_00020_attachment_02.png": "This is a scanned document image with blue-toned background and red text reading 'Scanned Document' in the center. No additional readable content, transaction data, or receipt information is visible in this image."
   }
 }

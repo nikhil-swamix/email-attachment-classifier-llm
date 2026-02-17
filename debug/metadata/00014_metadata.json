@@ -15,14 +15,14 @@
       "example_00014_attachment_02.png"
     ],
     "comments": {
-      "example_00014_attachment_01.png": "Centered red uppercase text reading \"COMPANY LOGO\" on a muted blue-gray background.",
-      "example_00014_attachment_02.png": "Centered red text reading \"COMPANY LOGO\" on a blue-gray gradient background.",
-      "example_00014_attachment_03.pdf": "\u041f\u043e\u043a\u0430\u043d\u0430 \u0437\u0430 \u043f\u043b\u0430\u0449\u0430\u043d\u0435 (10.12.2025, \u21160000000007) \u043e\u0442 \u0434\u043e\u0441\u0442\u0430\u0432\u0447\u0438\u043a \"Test Account\" \u0437\u0430 \u043f\u043e\u043b\u0443\u0447\u0430\u0442\u0435\u043b \u0430\u043f.7 (\u0415\u0413\u041d -999999999, \u0441\u0433\u0440\u0430\u0434\u0430 Test Building, \u0430\u0431\u043e\u043d\u0430\u0442\u0435\u043d \u2116268316): \u041c\u0435\u0441\u0435\u0447\u043d\u0430 \u0442\u0430\u043a\u0441\u0430 12/25 \u2014 13.29 \u20ac (\u043e\u0431\u0449\u043e 13.29 \u20ac; 25.99 \u043b\u0432). \u0418\u043c\u0430 QR \u043a\u043e\u0434 \u0438 \u043b\u0438\u043d\u043a \u0437\u0430 \u043c\u043e\u0431\u0438\u043b\u043d\u043e \u043f\u0440\u0438\u043b\u043e\u0436\u0435\u043d\u0438\u0435: https://livo.me/download."
+      "example_00014_attachment_01.png": "Image shows a gray-blue background with red text reading 'COMPANY.LOGO' in the upper left portion. This appears to be a simple logo placeholder or template design.",
+      "example_00014_attachment_02.png": "Image containing a company logo placeholder with red text reading 'COMPANY.LOGO' centered on a dark teal/gray background.",
+      "example_00014_attachment_03.pdf": "Invoice for payment dated 10/12/2025. Issued by Test Account to apartment ap.7 at Test Building. Monthly fee for December 2025: 13.29 EUR (25.99 BGN). Subscription number 268316. LIVO property management application promoted with QR code and download link."
     }
   },
   "comments": {
-    "example_00014_attachment_01.png": "Centered red uppercase text reading \"COMPANY LOGO\" on a muted blue-gray background.",
-    "example_00014_attachment_02.png": "Centered red text reading \"COMPANY LOGO\" on a blue-gray gradient background.",
-    "example_00014_attachment_03.pdf": "\u041f\u043e\u043a\u0430\u043d\u0430 \u0437\u0430 \u043f\u043b\u0430\u0449\u0430\u043d\u0435 (10.12.2025, \u21160000000007) \u043e\u0442 \u0434\u043e\u0441\u0442\u0430\u0432\u0447\u0438\u043a \"Test Account\" \u0437\u0430 \u043f\u043e\u043b\u0443\u0447\u0430\u0442\u0435\u043b \u0430\u043f.7 (\u0415\u0413\u041d -999999999, \u0441\u0433\u0440\u0430\u0434\u0430 Test Building, \u0430\u0431\u043e\u043d\u0430\u0442\u0435\u043d \u2116268316): \u041c\u0435\u0441\u0435\u0447\u043d\u0430 \u0442\u0430\u043a\u0441\u0430 12/25 \u2014 13.29 \u20ac (\u043e\u0431\u0449\u043e 13.29 \u20ac; 25.99 \u043b\u0432). \u0418\u043c\u0430 QR \u043a\u043e\u0434 \u0438 \u043b\u0438\u043d\u043a \u0437\u0430 \u043c\u043e\u0431\u0438\u043b\u043d\u043e \u043f\u0440\u0438\u043b\u043e\u0436\u0435\u043d\u0438\u0435: https://livo.me/download."
+    "example_00014_attachment_01.png": "Image shows a gray-blue background with red text reading 'COMPANY.LOGO' in the upper left portion. This appears to be a simple logo placeholder or template design.",
+    "example_00014_attachment_02.png": "Image containing a company logo placeholder with red text reading 'COMPANY.LOGO' centered on a dark teal/gray background.",
+    "example_00014_attachment_03.pdf": "Invoice for payment dated 10/12/2025. Issued by Test Account to apartment ap.7 at Test Building. Monthly fee for December 2025: 13.29 EUR (25.99 BGN). Subscription number 268316. LIVO property management application promoted with QR code and download link."
   }
 }

@@ -6,18 +6,19 @@
     "example_00012_attachment_02.png"
   ],
   "classification": {
-    "relevant": [],
-    "irrelevant": [
-      "example_00012_attachment_01.png",
+    "relevant": [
       "example_00012_attachment_02.png"
     ],
+    "irrelevant": [
+      "example_00012_attachment_01.png"
+    ],
     "comments": {
-      "example_00012_attachment_01.png": "Image: centered red text reading \"COMPANY LOGO\" on a muted blue-gray gradient background.",
-      "example_00012_attachment_02.png": "Image shows the words \"Scanned Document\" in red text centered over a blue water background."
+      "example_00012_attachment_01.png": "Image containing red text reading 'COMPANY.LOGO' displayed on a dark teal/gray background. This appears to be a placeholder or template for company branding purposes.",
+      "example_00012_attachment_02.png": "This is a scanned document image showing the text 'Scanned Document' in red lettering against a blurred blue background. The image appears to be a placeholder or header indicating a digitized document, but no actual document content is visible or readable."
     }
   },
   "comments": {
-    "example_00012_attachment_01.png": "Image: centered red text reading \"COMPANY LOGO\" on a muted blue-gray gradient background.",
-    "example_00012_attachment_02.png": "Image shows the words \"Scanned Document\" in red text centered over a blue water background."
+    "example_00012_attachment_01.png": "Image containing red text reading 'COMPANY.LOGO' displayed on a dark teal/gray background. This appears to be a placeholder or template for company branding purposes.",
+    "example_00012_attachment_02.png": "This is a scanned document image showing the text 'Scanned Document' in red lettering against a blurred blue background. The image appears to be a placeholder or header indicating a digitized document, but no actual document content is visible or readable."
   }
 }

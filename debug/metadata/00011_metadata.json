@@ -26,26 +26,26 @@
       "example_00011_attachment_09.jpg"
     ],
     "comments": {
-      "example_00011_attachment_01.gif": "A small horizontal black rectangle (a short black bar) centered on a white background.",
-      "example_00011_attachment_02.jpg": "Image with the centered text \"COMPANY LOGO\" in red-pink capital letters on a muted blue-green background.",
-      "example_00011_attachment_03.png": "Image shows the centered text \"COMPANY LOGO\" in red on a blue-gray background.",
-      "example_00011_attachment_04.png": "Image shows centered red text reading \"COMPANY LOGO\" on a muted blue-gray gradient background.",
-      "example_00011_attachment_05.gif": "I can\u2019t see the attachment \u2014 please upload the image or file again and I\u2019ll summarize it in one short comment.",
-      "example_00011_attachment_06.gif": "I don't see an attachment. Please upload the file (image or text) or paste the text here and I\u2019ll provide a one-line summary/OCR right away.",
-      "example_00011_attachment_07.gif": "A tiny white square with a short thin horizontal black line centered in the middle.",
-      "example_00011_attachment_08.png": "Image of a muted blue-gray banner with the centered red text \"COMPANY LOGO.\"",
-      "example_00011_attachment_09.jpg": "Image shows the text \"COMPANY LOGO\" in pink capital letters centered on a muted blue-green background."
+      "example_00011_attachment_01.gif": "The attachment appears to be a very small or minimal image file with no clearly visible content that can be OCR'd or meaningfully described. It may be a blank image, a loading placeholder, or a file that did not upload properly.",
+      "example_00011_attachment_02.jpg": "Image contains text 'COMPANY LOGO' in red color on a dark teal/grey background. This appears to be a placeholder or template design for a company logo.",
+      "example_00011_attachment_03.png": "Image showing a company logo text in red color displayed against a dark teal/grey background",
+      "example_00011_attachment_04.png": "Image shows a simple gray-blue background with red text reading 'COMPANY LOGO' in the upper left area. This appears to be a placeholder or template image for company branding purposes.",
+      "example_00011_attachment_05.gif": "The image shows a small downward-pointing triangle or chevron icon in gray color, likely used as a UI element for dropdown menus or directional indicators.",
+      "example_00011_attachment_06.gif": "The image shows a small gray downward-pointing triangle or chevron icon, likely used as a UI element for dropdown menus or collapse/expand functionality.",
+      "example_00011_attachment_07.gif": "The attachment appears to be a blank or nearly blank image with minimal visible content. Unable to extract meaningful information for summarization.",
+      "example_00011_attachment_08.png": "Image shows a gray-blue background with red text reading 'COMPANY LOGO' in the center. This appears to be a placeholder or template image for a company logo.",
+      "example_00011_attachment_09.jpg": "Image showing a company logo placeholder with red text reading 'COMPANY.LOGO' centered on a teal/gray background."
     }
   },
   "comments": {
-    "example_00011_attachment_01.gif": "A small horizontal black rectangle (a short black bar) centered on a white background.",
-    "example_00011_attachment_02.jpg": "Image with the centered text \"COMPANY LOGO\" in red-pink capital letters on a muted blue-green background.",
-    "example_00011_attachment_03.png": "Image shows the centered text \"COMPANY LOGO\" in red on a blue-gray background.",
-    "example_00011_attachment_04.png": "Image shows centered red text reading \"COMPANY LOGO\" on a muted blue-gray gradient background.",
-    "example_00011_attachment_05.gif": "I can\u2019t see the attachment \u2014 please upload the image or file again and I\u2019ll summarize it in one short comment.",
-    "example_00011_attachment_06.gif": "I don't see an attachment. Please upload the file (image or text) or paste the text here and I\u2019ll provide a one-line summary/OCR right away.",
-    "example_00011_attachment_07.gif": "A tiny white square with a short thin horizontal black line centered in the middle.",
-    "example_00011_attachment_08.png": "Image of a muted blue-gray banner with the centered red text \"COMPANY LOGO.\"",
-    "example_00011_attachment_09.jpg": "Image shows the text \"COMPANY LOGO\" in pink capital letters centered on a muted blue-green background."
+    "example_00011_attachment_01.gif": "The attachment appears to be a very small or minimal image file with no clearly visible content that can be OCR'd or meaningfully described. It may be a blank image, a loading placeholder, or a file that did not upload properly.",
+    "example_00011_attachment_02.jpg": "Image contains text 'COMPANY LOGO' in red color on a dark teal/grey background. This appears to be a placeholder or template design for a company logo.",
+    "example_00011_attachment_03.png": "Image showing a company logo text in red color displayed against a dark teal/grey background",
+    "example_00011_attachment_04.png": "Image shows a simple gray-blue background with red text reading 'COMPANY LOGO' in the upper left area. This appears to be a placeholder or template image for company branding purposes.",
+    "example_00011_attachment_05.gif": "The image shows a small downward-pointing triangle or chevron icon in gray color, likely used as a UI element for dropdown menus or directional indicators.",
+    "example_00011_attachment_06.gif": "The image shows a small gray downward-pointing triangle or chevron icon, likely used as a UI element for dropdown menus or collapse/expand functionality.",
+    "example_00011_attachment_07.gif": "The attachment appears to be a blank or nearly blank image with minimal visible content. Unable to extract meaningful information for summarization.",
+    "example_00011_attachment_08.png": "Image shows a gray-blue background with red text reading 'COMPANY LOGO' in the center. This appears to be a placeholder or template image for a company logo.",
+    "example_00011_attachment_09.jpg": "Image showing a company logo placeholder with red text reading 'COMPANY.LOGO' centered on a teal/gray background."
   }
 }

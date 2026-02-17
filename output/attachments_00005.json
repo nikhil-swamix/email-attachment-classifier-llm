@@ -9,10 +9,10 @@
     "example_00005_attachment_04.png"
   ],
   "comments": {
-    "example_00005_attachment_01.png": "Image showing the words \"COMPANY LOGO\" in red, centered on a muted teal background.",
-    "example_00005_attachment_02.png": "Centered red text reading \"COMPANY LOGO\" on a muted blue-gray background.",
-    "example_00005_attachment_03.png": "Image showing the words \"COMPANY LOGO\" in red, centered on a muted blue-gray background.",
-    "example_00005_attachment_04.png": "Placeholder slide showing the text \"COMPANY LOGO\" in red, centered on a muted blue-gray background.",
-    "example_00005_attachment_05.pdf": "\u041f\u043e\u043a\u0430\u043d\u0430 \u0437\u0430 \u043f\u043b\u0430\u0449\u0430\u043d\u0435 \u21160000000006 (10/12/2025) \u043e\u0442 Test Account \u0437\u0430 \u041f\u043e\u043b\u0443\u0447\u0430\u0442\u0435\u043b \u0430\u043f.6 (\u0415\u0413\u041d -999999999), \u0430\u0431\u043e\u043d\u0430\u0442\u0435\u043d \u2116237052 \u2014 \u041c\u0435\u0441\u0435\u0447\u043d\u0430 \u0442\u0430\u043a\u0441\u0430 12/25: 1 x 5.11 \u20ac (\u041e\u0431\u0449\u043e 5.11 \u20ac, 9.99 \u043b\u0432), \u0441 \u0434\u0430\u0434\u0435\u043d\u043e \u0441\u044a\u0433\u043b\u0430\u0441\u0438\u0435 \u0437\u0430 \u043f\u043e\u043b\u0437\u0432\u0430\u043d\u0435 \u043d\u0430 \u043b\u0438\u0447\u043d\u0438 \u0434\u0430\u043d\u043d\u0438 \u0438 QR/\u043b\u0438\u043d\u043a \u0437\u0430 \u043c\u043e\u0431\u0438\u043b\u043d\u043e\u0442\u043e \u043f\u0440\u0438\u043b\u043e\u0436\u0435\u043d\u0438\u0435 LIVO."
+    "example_00005_attachment_01.png": "Image contains a simple logo with red text reading 'COMPANY.LOGO' centered on a dark teal/grey background.",
+    "example_00005_attachment_02.png": "Image contains text reading 'COMPANY.LOGO' in red letters on a dark teal/gray background. This appears to be a placeholder or template image for a company logo.",
+    "example_00005_attachment_03.png": "Image shows a gray background with red text reading 'COMPANY LOGO' centered in the upper portion of the image.",
+    "example_00005_attachment_04.png": "Image showing a company logo placeholder with red text reading 'COMPANY.LOGO' centered on a dark teal/gray background.",
+    "example_00005_attachment_05.pdf": "This is a payment invoice (Pokana za plashane) dated 10/12/2025 from Test Account to recipient at apartment 6, Test Building. It shows a monthly fee charge of 5.11 EUR (9.99 BGN) for December 2025. The subscriber number is 237052. The document includes data consent notice and a link to the LIVO mobile application for property management."
   }
 }

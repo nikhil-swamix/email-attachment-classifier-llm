@@ -10,9 +10,10 @@
     "example_00008_attachment_06.png"
   ],
   "classification": {
-    "relevant": [],
+    "relevant": [
+      "example_00008_attachment_01.png"
+    ],
     "irrelevant": [
-      "example_00008_attachment_01.png",
       "example_00008_attachment_02.png",
       "example_00008_attachment_03.png",
       "example_00008_attachment_04.png",
@@ -20,20 +21,20 @@
       "example_00008_attachment_06.png"
     ],
     "comments": {
-      "example_00008_attachment_01.png": "Image shows the centered text \"COMPANY LOGO\" in red with a slight shadow on a muted teal/gray background.",
-      "example_00008_attachment_02.png": "Small blue square icon with a white \"in\" (LinkedIn logo).",
-      "example_00008_attachment_03.png": "A simple purple rounded-square icon with a small black dot near the upper-right corner.",
-      "example_00008_attachment_04.png": "A simple Facebook logo: a white lowercase \"f\" centered on a circular blue background.",
-      "example_00008_attachment_05.png": "A simple blue-purple icon showing a rounded rectangle with a white play triangle\u2014looks like a video/play button image.",
-      "example_00008_attachment_06.png": "Image shows the centered text \"COMPANY LOGO\" in red on a muted blue\u2011teal background."
+      "example_00008_attachment_01.png": "Image contains a company logo placeholder with red text reading 'COMPANY.LOGO' centered on a dark teal/gray background.",
+      "example_00008_attachment_02.png": "LinkedIn logo - a professional social networking platform icon displayed in dark blue/purple color with white 'in' letters",
+      "example_00008_attachment_03.png": "This is a circular blue icon featuring a white dollar sign ($) symbol in the center, commonly used to represent money, payments, financial transactions, or currency-related features in user interfaces.",
+      "example_00008_attachment_04.png": "This is the Facebook logo - a blue square with a white lowercase 'f' icon, commonly used as the social media platform's branding and app icon.",
+      "example_00008_attachment_05.png": "This is a blue play button icon, commonly used to represent video playback or media player functionality on digital platforms and applications.",
+      "example_00008_attachment_06.png": "Image displays a company logo in red text reading 'COMPANY.LOGO' centered on a dark teal/gray background."
     }
   },
   "comments": {
-    "example_00008_attachment_01.png": "Image shows the centered text \"COMPANY LOGO\" in red with a slight shadow on a muted teal/gray background.",
-    "example_00008_attachment_02.png": "Small blue square icon with a white \"in\" (LinkedIn logo).",
-    "example_00008_attachment_03.png": "A simple purple rounded-square icon with a small black dot near the upper-right corner.",
-    "example_00008_attachment_04.png": "A simple Facebook logo: a white lowercase \"f\" centered on a circular blue background.",
-    "example_00008_attachment_05.png": "A simple blue-purple icon showing a rounded rectangle with a white play triangle\u2014looks like a video/play button image.",
-    "example_00008_attachment_06.png": "Image shows the centered text \"COMPANY LOGO\" in red on a muted blue\u2011teal background."
+    "example_00008_attachment_01.png": "Image contains a company logo placeholder with red text reading 'COMPANY.LOGO' centered on a dark teal/gray background.",
+    "example_00008_attachment_02.png": "LinkedIn logo - a professional social networking platform icon displayed in dark blue/purple color with white 'in' letters",
+    "example_00008_attachment_03.png": "This is a circular blue icon featuring a white dollar sign ($) symbol in the center, commonly used to represent money, payments, financial transactions, or currency-related features in user interfaces.",
+    "example_00008_attachment_04.png": "This is the Facebook logo - a blue square with a white lowercase 'f' icon, commonly used as the social media platform's branding and app icon.",
+    "example_00008_attachment_05.png": "This is a blue play button icon, commonly used to represent video playback or media player functionality on digital platforms and applications.",
+    "example_00008_attachment_06.png": "Image displays a company logo in red text reading 'COMPANY.LOGO' centered on a dark teal/gray background."
   }
 }

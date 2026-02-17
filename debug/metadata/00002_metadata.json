@@ -13,12 +13,12 @@
       "example_00002_attachment_01.png"
     ],
     "comments": {
-      "example_00002_attachment_01.png": "Centered red text reading \"COMPANY LOGO\" on a muted teal/blue-gray background.",
-      "example_00002_attachment_02.pdf": "Receipt (05/01/2026, No.2000000001) from Test Account to Client 1 (ap.1, subs. 177167): Test 01/26 \u20ac36.92 + Deposit \u20ac474.38 = \u20ac511.30 (BGN 1,000.02). Includes LIVO app download link."
+      "example_00002_attachment_01.png": "Image shows a company logo placeholder with red text reading 'COMPANY.LOGO' centered on a dark teal/grey background.",
+      "example_00002_attachment_02.pdf": "This is a receipt (\u043a\u0432\u0438\u0442\u0430\u043d\u0446\u0438\u044f) dated 05/01/2026 from Test Account to Client 1 for apartment ap.1 at Test Building. The invoice shows a charge of 36.92\u20ac for Test 01/26 service and a 474.38\u20ac deposit, totaling 511.30\u20ac (1,000.02 BGN). The document includes information about the LIVO mobile application for property management."
     }
   },
   "comments": {
-    "example_00002_attachment_01.png": "Centered red text reading \"COMPANY LOGO\" on a muted teal/blue-gray background.",
-    "example_00002_attachment_02.pdf": "Receipt (05/01/2026, No.2000000001) from Test Account to Client 1 (ap.1, subs. 177167): Test 01/26 \u20ac36.92 + Deposit \u20ac474.38 = \u20ac511.30 (BGN 1,000.02). Includes LIVO app download link."
+    "example_00002_attachment_01.png": "Image shows a company logo placeholder with red text reading 'COMPANY.LOGO' centered on a dark teal/grey background.",
+    "example_00002_attachment_02.pdf": "This is a receipt (\u043a\u0432\u0438\u0442\u0430\u043d\u0446\u0438\u044f) dated 05/01/2026 from Test Account to Client 1 for apartment ap.1 at Test Building. The invoice shows a charge of 36.92\u20ac for Test 01/26 service and a 474.38\u20ac deposit, totaling 511.30\u20ac (1,000.02 BGN). The document includes information about the LIVO mobile application for property management."
   }
 }

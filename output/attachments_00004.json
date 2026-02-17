@@ -10,11 +10,11 @@
     "example_00004_attachment_04.jpg"
   ],
   "comments": {
-    "example_00004_attachment_01.png": "Image shows the words \"COMPANY LOGO\" in red, centered on a blue-gray background \u2014 a placeholder for a company logo.",
-    "example_00004_attachment_02.png": "Image of a simple placeholder showing the text \"COMPANY LOGO\" in red on a blue-gray background.",
-    "example_00004_attachment_03.png": "Image showing the words \"COMPANY LOGO\" in red text centered on a muted teal/blue background.",
-    "example_00004_attachment_04.jpg": "Image contains the text \"COMPANY LOGO\" in red/pink centered on a muted blue-green background.",
-    "example_00004_attachment_05.pdf": "Receipt (\u041a\u0432\u0438\u0442\u0430\u043d\u0446\u0438\u044f) dated 06/01/2026, No. 2000000003: payment from Test Account to Client 1 for \u20ac20,000.00 (39,116.60 BGN) \u2014 items: Test 01/26 \u20ac14.82 and Deposit \u20ac19,985.18; building: Test Building, apt. ap.1, subscriber no. 177167.",
-    "example_00004_attachment_06.png": "Image showing the words \"Scanned Document\" in red text over a blurred water background \u2014 OCR result: \"Scanned Document.\""
+    "example_00004_attachment_01.png": "Image containing red text that reads 'COMPANY LOGO' on a dark teal/blue-gray background. This appears to be a placeholder or template image for a company logo.",
+    "example_00004_attachment_02.png": "Image displaying red text reading 'COMPANY.LOGO' on a dark teal/blue-gray background. This appears to be a placeholder or template for a company logo.",
+    "example_00004_attachment_03.png": "The image displays a gray-blue background with red text reading 'COMPANY LOGO' in the center, representing a generic company logo placeholder.",
+    "example_00004_attachment_04.jpg": "Image contains only a company logo placeholder with red text reading 'COMPANY.LOGO' on a dark teal/gray background. No other content or information is present.",
+    "example_00004_attachment_05.pdf": "This is a receipt (\u043a\u0432\u0438\u0442\u0430\u043d\u0446\u0438\u044f) dated 06/01/2026 from Test Account to Client 1 for apartment ap.1 at Test Building. The receipt shows a partial charge for January 2026 (14.82 \u20ac) and a deposit of 19,985.18 \u20ac for a total of 20,000.00 \u20ac (39,116.60 BGN). The document includes subscription number 177167 and promotes the LIVO mobile application for property management.",
+    "example_00004_attachment_06.png": "This is a scanned document image showing the text 'Scanned Document' in red letters against a blue textured background. No additional content or meaningful information is visible in this image."
   }
 }

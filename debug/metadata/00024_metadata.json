@@ -10,27 +10,27 @@
   ],
   "classification": {
     "relevant": [
+      "example_00024_attachment_01.png",
       "example_00024_attachment_02.pdf",
       "example_00024_attachment_04.pdf"
     ],
     "irrelevant": [
-      "example_00024_attachment_01.png",
       "example_00024_attachment_03.png",
       "example_00024_attachment_05.png"
     ],
     "comments": {
-      "example_00024_attachment_01.png": "Image shows the words \"Scanned Document\" in red centered over a blue, water-textured background.",
-      "example_00024_attachment_02.pdf": "\u041f\u043e\u043a\u0430\u043d\u0430 \u0437\u0430 \u043f\u043b\u0430\u0449\u0430\u043d\u0435 \u043e\u0442 10/12/2025 \u21160000000007 \u0437\u0430 \u0430\u0431\u043e\u043d\u0430\u0442\u0435\u043d \u043d\u043e\u043c\u0435\u0440 268316 (\u0430\u043f.7, Test Building) \u2014 \u043c\u0435\u0441\u0435\u0447\u043d\u0430 \u0442\u0430\u043a\u0441\u0430 12/25: 13.29 \u20ac (\u043e\u0431\u0449\u043e 13.29 \u20ac, \u043e\u0431\u0449\u043e \u0432 \u043b\u0432 25.99 \u043b\u0432); \u0434\u043e\u0441\u0442\u0430\u0432\u0447\u0438\u043a Test Account; \u0415\u0413\u041d -999999999; \u043b\u0438\u043d\u043a \u0437\u0430 \u043c\u043e\u0431\u0438\u043b\u043d\u043e \u043f\u0440\u0438\u043b\u043e\u0436\u0435\u043d\u0438\u0435: https://livo.me/download.",
-      "example_00024_attachment_03.png": "Image showing the words \"COMPANY LOGO\" in red, centered on a blue-gray background.",
-      "example_00024_attachment_04.pdf": "Payment notice (10/12/2025, No.0000000007) from Test Account to \u0430\u043f.7 (\u0430\u0431\u043e\u043d\u0430\u0442 \u2116268316): monthly fee 12/25 \u2014 \u20ac13.29 (25.99 \u043b\u0432), includes recipient consent for personal data use and a QR/link to download the LIVO app.",
-      "example_00024_attachment_05.png": "Image showing the centered red text \"COMPANY LOGO\" on a muted blue-gray background."
+      "example_00024_attachment_01.png": "The image shows a scanned document with text overlay reading 'Scanned Document' in red letters against a blue textured background. No other readable content or document details are visible in this image.",
+      "example_00024_attachment_02.pdf": "Invoice for payment dated 10/12/2025 (Invoice #0000000007) from Test Account to apartment 7. Monthly fee for December 2025: 13.29 EUR (25.99 BGN). Total amount due: 13.29 EUR. Subscriber number: 268316, Building: Test Building, Apartment: ap.7, EGN: -999999999.",
+      "example_00024_attachment_03.png": "Image showing a company logo in red text that reads 'COMPANY.LOGO' centered on a dark teal/gray background.",
+      "example_00024_attachment_04.pdf": "This is an Invoice/Payment Notice (\u041f\u043e\u043a\u0430\u043d\u0430 \u0437\u0430 \u043f\u043b\u0430\u0449\u0430\u043d\u0435) dated 10/12/2025 from Test Account to recipient ap.7 (apartment 7) at Test Building. The invoice shows a monthly fee of 13.29 \u20ac for December 2025, with a total amount due of 25.99 BGN (Bulgarian Lev). Subscriber number is 268316. The document includes a data processing consent statement and a promotional link for the LIVO property management mobile application.",
+      "example_00024_attachment_05.png": "Image shows a simple graphic with 'COMPANY LOGO' text in red color centered on a teal/gray-blue background."
     }
   },
   "comments": {
-    "example_00024_attachment_01.png": "Image shows the words \"Scanned Document\" in red centered over a blue, water-textured background.",
-    "example_00024_attachment_02.pdf": "\u041f\u043e\u043a\u0430\u043d\u0430 \u0437\u0430 \u043f\u043b\u0430\u0449\u0430\u043d\u0435 \u043e\u0442 10/12/2025 \u21160000000007 \u0437\u0430 \u0430\u0431\u043e\u043d\u0430\u0442\u0435\u043d \u043d\u043e\u043c\u0435\u0440 268316 (\u0430\u043f.7, Test Building) \u2014 \u043c\u0435\u0441\u0435\u0447\u043d\u0430 \u0442\u0430\u043a\u0441\u0430 12/25: 13.29 \u20ac (\u043e\u0431\u0449\u043e 13.29 \u20ac, \u043e\u0431\u0449\u043e \u0432 \u043b\u0432 25.99 \u043b\u0432); \u0434\u043e\u0441\u0442\u0430\u0432\u0447\u0438\u043a Test Account; \u0415\u0413\u041d -999999999; \u043b\u0438\u043d\u043a \u0437\u0430 \u043c\u043e\u0431\u0438\u043b\u043d\u043e \u043f\u0440\u0438\u043b\u043e\u0436\u0435\u043d\u0438\u0435: https://livo.me/download.",
-    "example_00024_attachment_03.png": "Image showing the words \"COMPANY LOGO\" in red, centered on a blue-gray background.",
-    "example_00024_attachment_04.pdf": "Payment notice (10/12/2025, No.0000000007) from Test Account to \u0430\u043f.7 (\u0430\u0431\u043e\u043d\u0430\u0442 \u2116268316): monthly fee 12/25 \u2014 \u20ac13.29 (25.99 \u043b\u0432), includes recipient consent for personal data use and a QR/link to download the LIVO app.",
-    "example_00024_attachment_05.png": "Image showing the centered red text \"COMPANY LOGO\" on a muted blue-gray background."
+    "example_00024_attachment_01.png": "The image shows a scanned document with text overlay reading 'Scanned Document' in red letters against a blue textured background. No other readable content or document details are visible in this image.",
+    "example_00024_attachment_02.pdf": "Invoice for payment dated 10/12/2025 (Invoice #0000000007) from Test Account to apartment 7. Monthly fee for December 2025: 13.29 EUR (25.99 BGN). Total amount due: 13.29 EUR. Subscriber number: 268316, Building: Test Building, Apartment: ap.7, EGN: -999999999.",
+    "example_00024_attachment_03.png": "Image showing a company logo in red text that reads 'COMPANY.LOGO' centered on a dark teal/gray background.",
+    "example_00024_attachment_04.pdf": "This is an Invoice/Payment Notice (\u041f\u043e\u043a\u0430\u043d\u0430 \u0437\u0430 \u043f\u043b\u0430\u0449\u0430\u043d\u0435) dated 10/12/2025 from Test Account to recipient ap.7 (apartment 7) at Test Building. The invoice shows a monthly fee of 13.29 \u20ac for December 2025, with a total amount due of 25.99 BGN (Bulgarian Lev). Subscriber number is 268316. The document includes a data processing consent statement and a promotional link for the LIVO property management mobile application.",
+    "example_00024_attachment_05.png": "Image shows a simple graphic with 'COMPANY LOGO' text in red color centered on a teal/gray-blue background."
   }
 }

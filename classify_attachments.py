@@ -6,23 +6,14 @@ from pathlib import Path
 from typing import Dict, List
 
 from mailparser import parse_from_file
-from openai import OpenAI
 from dotenv import load_dotenv
+from helpers import call_ai_api, AttachmentClassification, build_comment_messages, build_text_messages
 
 # Load environment variables from .env file
 load_dotenv()
 
 
 COMMENTS_CACHE_PATH = Path("comments_cache.json")
-CLASSIFICATION_SCHEMA = {
-    "type": "object",
-    "properties": {
-        "relevant": {"type": "array", "items": {"type": "string"}},
-        "irrelevant": {"type": "array", "items": {"type": "string"}},
-    },
-    "required": ["relevant", "irrelevant"],
-    "additionalProperties": False,
-}
 
 
 def extract_html_body_and_attachments(eml_path: str):
@@ -47,36 +38,17 @@ def save_comments_cache(path: Path, cache: dict):
         json.dump(cache, f, indent=2)
 
 
-def build_content(filename: str, payload: bytes) -> list:
+def summarize_attachment(filename: str, payload: bytes, provider: str) -> str:
     prompt = "Summarize this attachment content in one short comment. OCR the contents if image, or summarize with the text content if text-based, or describe the image if image-based. if its PDF then only mention if its important if its transaction\bill\receipt and mention in english what it is."
-    ext = Path(filename).suffix.lower()
-    content = [{"type": "input_text", "text": prompt}]
-    if not payload:
-        return content
-    b64 = base64.b64encode(payload).decode("utf-8")
-    if ext == ".pdf":
-        return [
-            {"type": "input_file", "filename": filename, "file_data": f"data:application/pdf;base64,{b64}"},
-            {"type": "input_text", "text": prompt},
-        ]
-    if ext in {".png", ".jpg", ".jpeg", ".gif", ".webp"}:
-        mime = "image/jpeg" if ext in {".jpg", ".jpeg"} else f"image/{ext.lstrip('.')}"
-        return content + [{"type": "input_image", "image_url": f"data:{mime};base64,{b64}"}]
-    text = payload.decode("utf-8", errors="ignore")
-    return [{"type": "input_text", "text": f"{prompt}\n\n{text[:8000]}"}]
+    messages = build_comment_messages(filename, payload, provider, prompt)
+    resp = call_ai_api(provider, messages)
+    return (resp.content if hasattr(resp, "content") else resp).strip() or "no readable text"
 
 
-def summarize_attachment(filename: str, payload: bytes, client: OpenAI, model: str) -> str:
-    content = build_content(filename, payload)
-    resp = client.responses.create(model=model, input=[{"role": "user", "content": content}])
-    return (resp.output_text or "").strip() or "no readable text"
-
-
-def build_comments(attachment_filenames: List[str], mail, cache: dict, client: OpenAI, model: str, source_path: str) -> Dict[str, str]:
+def build_comments(attachment_filenames: List[str], mail, cache: dict, provider: str, source_path: str) -> Dict[str, str]:
     att_map = {att.get("filename"): att for att in mail.attachments}
     comments = {}
     for name in attachment_filenames:
-
         cached = cache.get(name, "")
         if cached and cached.strip():
             comments[name] = cached
@@ -88,7 +60,7 @@ def build_comments(attachment_filenames: List[str], mail, cache: dict, client: O
                 payload = base64.b64decode(payload)
             except Exception:
                 payload = payload.encode()
-        comment = summarize_attachment(name, payload if isinstance(payload, (bytes, bytearray)) else b"", client, model).strip()
+        comment = summarize_attachment(name, payload if isinstance(payload, (bytes, bytearray)) else b"", provider).strip()
         comment = comment or "no readable text"
         cache[name] = comment
         comments[name] = comment
@@ -138,61 +110,64 @@ def clean_html_for_analysis(html: str) -> str:
 
 
 # Prompt template for classifying attachments
-CLASSIFICATION_PROMPT_TEMPLATE = """You are analyzing an email to classify its attachments. 
+CLASSIFICATION_PROMPT_TEMPLATE = """You are analyzing an email to classify its attachments as "relevant" (meaningful content to extract) or "irrelevant" (noise/decorative).
 
-The email's HTML body is provided below. Based ONLY on the HTML content, classify each attachment as either "relevant" or "irrelevant".
+## Classification Criteria
 
-- **relevant**: Attachments that contain meaningful information that should be extracted from the email (e.g., documents, reports, invoices, data files)
-- **irrelevant**: Attachments that are just noise in the HTML (e.g., social media icons, company logos, signature images, decorative images)
+**Relevant** - Attachments containing actual information, documents, or content the recipient should review:
+- Scanned documents (invoices, receipts, contracts, statements, medical records, etc.)
+- PDFs with transaction/billing/information content
+- Reports, spreadsheets, presentations, or data files
+- Any image that appears to be a document screenshot or scan
+- Attachments explicitly mentioned or referenced in email body as something to review
+- Document-like content even if OCR shows "dummy text" (scanned docs often have poor OCR)
 
-IMPORTANT:
-- Base your classification ONLY on how the attachment is referenced or used in the HTML body
-- Do NOT use the filename, file type, or any other metadata
-- Look for context clues in the HTML: is the attachment mentioned in the text? Is it referenced as a document to review? Or is it just a decorative image?
+**Irrelevant** - Purely visual/decorative elements with no informational value:
+- Company logos and branding images
+- Social media icons (Facebook, Twitter, LinkedIn, etc.)
+- Email signature elements
+- Decorative dividers, spacers, or background patterns
+- Stock marketing imagery
+- Generic header/footer images
 
-Each attachment includes a "comment" that summarizes its contents. Use this comment as context (still base decisions on the HTML).
+## Key Decision Framework
 
-Attachments to classify (JSON array of objects with filename + comment):
+1. **Scanned Documents Rule**: If the comment suggests the attachment is a scanned document, receipt, invoice, or statement—even with poor/dummy OCR—**MARK AS RELEVANT**. Scanned documents are critical business records.
+
+2. **HTML Context Rule**: Check how the attachment appears in HTML:
+   - Embedded in flow with descriptive text → likely relevant
+   - In signature/footer area → likely irrelevant
+   - Listed as "attached document" or similar → relevant
+   - Used as icon/button with no reference → likely irrelevant
+
+3. **Comment as Context**: The attachment comment summarizes actual content. If comment describes document/transaction/receipt content OR mentions "scanned document", "invoice", "receipt", "statement", etc. → **RELEVANT**. This includes placeholder/watermark images containing such text—they're part of the document pipeline and should be preserved. Only ignore if comment clearly describes purely decorative element (logo, icon, signature image) without any document-related terminology.
+
+4. **Default to Relevant when uncertain**: When an attachment's purpose is ambiguous, default to **relevant**. It's safer to preserve potentially important content than discard it.
+
+Attachments to classify (JSON array with filename + content summary from comment):
 {attachments_json}
 
 HTML Body:
 {html_body}
 
-Respond with a JSON object in this exact format:
+Respond with JSON:
 {{
   "relevant": ["filename1", "filename2", ...],
   "irrelevant": ["filename3", "filename4", ...]
 }}
 
-Every attachment must be classified into exactly one category. Return only the JSON, no other text."""
+Every attachment must be in exactly one category. Return only JSON, no explanation."""
 
 
 def classify_attachments(
-    html_body: str, attachment_filenames: List[str], attachment_comments: Dict[str, str], client: OpenAI, model: str
+    html_body: str, attachment_filenames: List[str], attachment_comments: Dict[str, str], provider: str
 ) -> Dict[str, List[str]]:
-    """
-    Classify email attachments as relevant or irrelevant using LLM.
-
-    Args:
-        html_body: The HTML body of the email
-        attachment_filenames: List of attachment filenames to classify
-        attachment_comments: Map of filename -> summary comment
-
-    Returns:
-        Dictionary with 'relevant' and 'irrelevant' keys
-    """
     if not attachment_filenames:
         return {"relevant": [], "irrelevant": []}
-
-    # Clean HTML for better analysis
     cleaned_html = clean_html_for_analysis(html_body)
-
-    # Truncate HTML if too long (Claude has token limits)
-    max_html_length = 200000  # Leave room for prompt and response
+    max_html_length = 200000
     if len(cleaned_html) > max_html_length:
         cleaned_html = cleaned_html[:max_html_length] + "... [truncated]"
-
-    # Build prompt from template
     prompt = CLASSIFICATION_PROMPT_TEMPLATE.format(
         attachments_json=json.dumps(
             [{"filename": f, "comment": attachment_comments.get(f, "")} for f in attachment_filenames],
@@ -200,26 +175,14 @@ def classify_attachments(
         ),
         html_body=cleaned_html,
     )
-
-    resp = client.responses.create(
-        model=model,
-        input=[{"role": "user", "content": [{"type": "input_text", "text": prompt}]}],
-        text={
-            "format": {
-                "type": "json_schema",
-                "name": "attachment_classification",
-                "strict": True,
-                "schema": CLASSIFICATION_SCHEMA,
-            }
-        },
-    )
-    result = json.loads(resp.output_text or "{}")
-
-    relevant = [a for a in result.get("relevant", []) if a in attachment_filenames]
-    irrelevant = [a for a in result.get("irrelevant", []) if a in attachment_filenames]
-    missing = set(attachment_filenames) - set(relevant + irrelevant)
+    messages = build_text_messages(prompt, provider)
+    result = call_ai_api(provider, messages, AttachmentClassification)
+    result = result.model_dump()
+    relevant_set = {a for a in result.get("relevant", []) if a in attachment_filenames}
+    irrelevant = [a for a in result.get("irrelevant", []) if a in attachment_filenames and a not in relevant_set]
+    missing = set(attachment_filenames) - relevant_set - set(irrelevant)
     irrelevant += list(missing)
-    return {"relevant": sorted(relevant), "irrelevant": sorted(irrelevant)}
+    return {"relevant": sorted(relevant_set), "irrelevant": sorted(irrelevant)}
 
 
 def extract_and_save_attachments(mail, attachment_filenames: List[str], example_num: str, debug_dir: Path) -> Dict[str, str]:
@@ -316,12 +279,7 @@ def save_debug_data(
 
 
 def main():
-    # Get API key from environment variable
-    api_key = os.getenv("OPENAI_API_KEY")
-    if not api_key:
-        raise ValueError("OPENAI_API_KEY environment variable must be set")
-    model = os.getenv("OPENAI_MODEL", "gpt-5-mini")
-    openai_client = OpenAI(api_key=api_key)
+    provider = os.getenv("AI_PROVIDER", "anthropic")
     comments_cache = load_comments_cache(COMMENTS_CACHE_PATH)
 
     # Setup paths
@@ -356,11 +314,11 @@ def main():
                 result = {"relevant": [], "irrelevant": [], "comments": {}}
             else:
                 print(f"  Found {len(attachments)} attachments: {', '.join(attachments)}")
-                comments = build_comments(attachments, mail, comments_cache, openai_client, model, str(eml_file))
+                comments = build_comments(attachments, mail, comments_cache, provider, str(eml_file))
                 save_comments_cache(COMMENTS_CACHE_PATH, comments_cache)
 
                 # Classify attachments
-                result = classify_attachments(html_body, attachments, comments, openai_client, model)
+                result = classify_attachments(html_body, attachments, comments, provider)
                 result["comments"] = {f: comments.get(f, "") for f in attachments}
 
             # Generate output filename

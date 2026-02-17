@@ -23,22 +23,22 @@
       "example_00016_attachment_07.png"
     ],
     "comments": {
-      "example_00016_attachment_01.png": "A small grayscale rounded-square icon showing a circular clockwise arrow wrapping around a right-pointing play triangle.",
-      "example_00016_attachment_02.png": "I don\u2019t see an attachment. Please upload the image/file (or paste the text) and I\u2019ll OCR or summarize it and give a one-line comment.",
-      "example_00016_attachment_03.png": "Image shows the text \"COMPANY LOGO\" in red, centered on a muted blue-green background.",
-      "example_00016_attachment_04.jpg": "Image with centered pink text reading \"COMPANY LOGO\" on a muted blue-green background.",
-      "example_00016_attachment_05.jpg": "Image of a dark teal background with the centered text \"COMPANY LOGO\" in red/pink.",
-      "example_00016_attachment_06.pdf": "\u041f\u043e\u043a\u0430\u043d\u0430 \u0437\u0430 \u043f\u043b\u0430\u0449\u0430\u043d\u0435 (10/12/2025, \u21160000000007) \u043e\u0442 Test Account \u0437\u0430 \u0430\u043f.7 (\u0430\u0431\u043e\u043d\u0430\u0442 \u2116268316) \u2014 \u043c\u0435\u0441\u0435\u0447\u043d\u0430 \u0442\u0430\u043a\u0441\u0430 12/25: 13.29 \u20ac (\u043e\u0431\u0449\u043e 25.99 \u043b\u0432), \u0441\u044a\u0441 \u0441\u044a\u0433\u043b\u0430\u0441\u0438\u0435 \u0437\u0430 \u043e\u0431\u0440\u0430\u0431\u043e\u0442\u043a\u0430 \u043d\u0430 \u043b\u0438\u0447\u043d\u0438 \u0434\u0430\u043d\u043d\u0438 \u0438 \u043b\u0438\u043d\u043a/QR \u0437\u0430 \u043f\u0440\u0438\u043b\u043e\u0436\u0435\u043d\u0438\u0435\u0442\u043e LIVO.",
-      "example_00016_attachment_07.png": "Image of a dark teal banner with the words \"COMPANY LOGO\" centered in bold red text with a blue drop shadow."
+      "example_00016_attachment_01.png": "This is a YouTube icon - a gray circular button with a white play symbol in the center, commonly used as a link or app icon.",
+      "example_00016_attachment_02.png": "This is a Twitter logo icon - a circular gray button containing a white stylized bird symbol, commonly used as a social media platform identifier or navigation element.",
+      "example_00016_attachment_03.png": "Image showing a simple company logo placeholder with red text reading 'COMPANY LOGO' centered on a dark teal/gray background.",
+      "example_00016_attachment_04.jpg": "Image displaying 'COMPANY LOGO' text in red color on a dark teal/gray background.",
+      "example_00016_attachment_05.jpg": "Image contains text reading 'COMPANY LOGO' in red font displayed on a teal/dark cyan background. This appears to be a placeholder or template image for company branding.",
+      "example_00016_attachment_06.pdf": "This is a Bulgarian payment invoice (\u041f\u043e\u043a\u0430\u043d\u0430 \u0437\u0430 \u043f\u043b\u0430\u0449\u0430\u043d\u0435) dated 10/12/2025 for apartment ap.7 at Test Building. The invoice is from Test Account and shows a monthly fee of 13.29 EUR (25.99 BGN) for December 2025. Subscriber number is 268316. The document includes a reference to the LIVO property management application.",
+      "example_00016_attachment_07.png": "Image displaying 'COMPANY LOGO' text in red color on a dark teal/gray background."
     }
   },
   "comments": {
-    "example_00016_attachment_01.png": "A small grayscale rounded-square icon showing a circular clockwise arrow wrapping around a right-pointing play triangle.",
-    "example_00016_attachment_02.png": "I don\u2019t see an attachment. Please upload the image/file (or paste the text) and I\u2019ll OCR or summarize it and give a one-line comment.",
-    "example_00016_attachment_03.png": "Image shows the text \"COMPANY LOGO\" in red, centered on a muted blue-green background.",
-    "example_00016_attachment_04.jpg": "Image with centered pink text reading \"COMPANY LOGO\" on a muted blue-green background.",
-    "example_00016_attachment_05.jpg": "Image of a dark teal background with the centered text \"COMPANY LOGO\" in red/pink.",
-    "example_00016_attachment_06.pdf": "\u041f\u043e\u043a\u0430\u043d\u0430 \u0437\u0430 \u043f\u043b\u0430\u0449\u0430\u043d\u0435 (10/12/2025, \u21160000000007) \u043e\u0442 Test Account \u0437\u0430 \u0430\u043f.7 (\u0430\u0431\u043e\u043d\u0430\u0442 \u2116268316) \u2014 \u043c\u0435\u0441\u0435\u0447\u043d\u0430 \u0442\u0430\u043a\u0441\u0430 12/25: 13.29 \u20ac (\u043e\u0431\u0449\u043e 25.99 \u043b\u0432), \u0441\u044a\u0441 \u0441\u044a\u0433\u043b\u0430\u0441\u0438\u0435 \u0437\u0430 \u043e\u0431\u0440\u0430\u0431\u043e\u0442\u043a\u0430 \u043d\u0430 \u043b\u0438\u0447\u043d\u0438 \u0434\u0430\u043d\u043d\u0438 \u0438 \u043b\u0438\u043d\u043a/QR \u0437\u0430 \u043f\u0440\u0438\u043b\u043e\u0436\u0435\u043d\u0438\u0435\u0442\u043e LIVO.",
-    "example_00016_attachment_07.png": "Image of a dark teal banner with the words \"COMPANY LOGO\" centered in bold red text with a blue drop shadow."
+    "example_00016_attachment_01.png": "This is a YouTube icon - a gray circular button with a white play symbol in the center, commonly used as a link or app icon.",
+    "example_00016_attachment_02.png": "This is a Twitter logo icon - a circular gray button containing a white stylized bird symbol, commonly used as a social media platform identifier or navigation element.",
+    "example_00016_attachment_03.png": "Image showing a simple company logo placeholder with red text reading 'COMPANY LOGO' centered on a dark teal/gray background.",
+    "example_00016_attachment_04.jpg": "Image displaying 'COMPANY LOGO' text in red color on a dark teal/gray background.",
+    "example_00016_attachment_05.jpg": "Image contains text reading 'COMPANY LOGO' in red font displayed on a teal/dark cyan background. This appears to be a placeholder or template image for company branding.",
+    "example_00016_attachment_06.pdf": "This is a Bulgarian payment invoice (\u041f\u043e\u043a\u0430\u043d\u0430 \u0437\u0430 \u043f\u043b\u0430\u0449\u0430\u043d\u0435) dated 10/12/2025 for apartment ap.7 at Test Building. The invoice is from Test Account and shows a monthly fee of 13.29 EUR (25.99 BGN) for December 2025. Subscriber number is 268316. The document includes a reference to the LIVO property management application.",
+    "example_00016_attachment_07.png": "Image displaying 'COMPANY LOGO' text in red color on a dark teal/gray background."
   }
 }
